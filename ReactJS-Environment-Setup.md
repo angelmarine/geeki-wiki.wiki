@@ -29,6 +29,7 @@ npm install --save babel-preset-es201x // need to install this preset in order t
 # 4. Install Webpack
 ```Javascript
 npm install webpack --save
+npm install webpack-cli --save
 ```
 
 # 5. Create folders/files
