@@ -48,8 +48,13 @@ h1 {
 - CSS framework with prewritten CSS rules
 - Bootstrap grid system:
   - 12 equal-sized columns
-- Bootstrap classes
-1) container
+
+### Bootstrap classes
+1) row
+    - arranges HTML elements in rows
+
+2) container
+    - container to divide the webpage into different sections
 ```HTML
 <header class="container">
   <div class="row">
@@ -62,7 +67,9 @@ h1 {
  </div>
 </header>
 ```
-2) jumbotron
+
+3) jumbotron
+    - used to create large showcase sections featuring important contents
 ```HTML
 <section class="jumbotron">
   <div class="container">
@@ -70,7 +77,9 @@ h1 {
   </div>
 </section>
 ```
+
 3) col-sm-x
+    - used to span specified number of columns on the Bootstrap grid
 ```HTML
 <footer class="container">
   <div class="row">
