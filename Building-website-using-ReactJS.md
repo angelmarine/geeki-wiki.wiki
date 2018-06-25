@@ -98,4 +98,6 @@ class App extends Component {
 export default App;
 ```
 
-Video Resource: [Link](https://www.youtube.com/watch?v=jgVkR5EKI68&index=15&list=LLw12p-NEiLpNXzG2yiibZDg&t=1745s)
+### Resource
+- [Video](https://www.youtube.com/watch?v=jgVkR5EKI68&index=15&list=LLw12p-NEiLpNXzG2yiibZDg&t=1745s)
+- [Code](https://github.com/MyNameIsURL/react-bootstrap-website)
