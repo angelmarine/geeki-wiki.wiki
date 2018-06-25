@@ -142,3 +142,7 @@ $('.trigger').on('click', function(){
   }
 }
 ```
+
+### Resources
+- [Video 1](https://youtu.be/8kK-cA99SA0)
+- [Video 2](https://youtu.be/f1WMjDx4snI)
