@@ -88,3 +88,6 @@ h1 {
   </div>
 </footer>
 ```
+
+### Resources
+- Codeacademy
