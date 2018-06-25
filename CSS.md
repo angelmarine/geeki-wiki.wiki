@@ -1,6 +1,4 @@
-# CSS
-
-## Selectors
+# Selectors
 1. Element selector
 ```CSS
 h1 {
@@ -23,8 +21,8 @@ h1 {
 ```
 
 
-## Boundaries and Spaces
-### Box Model
+# Boundaries and Spaces
+## Box Model
 1. content
 
 2. padding: space between content and border
@@ -33,7 +31,7 @@ h1 {
 
 4. margin: space between HTML page element and next nearest element
 
-### Display
+## Display
 1. block: each element appear on its own line
 
 2. inline: elements appear on the same line as their neighboring elements
@@ -49,7 +47,7 @@ h1 {
 - Bootstrap grid system:
   - 12 equal-sized columns
 
-### Bootstrap classes
+## Bootstrap classes
 1) row
     - arranges HTML elements in rows
 
