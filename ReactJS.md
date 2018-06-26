@@ -18,6 +18,7 @@
 ### 5. Compatibility
 - Has native libraries for IOS and Android.
 
+##
 ## Element
 - Smallest building blocks of React apps.
 - Immutable objects, cheap to create
@@ -26,6 +27,7 @@
 const element = <h1>Hello, world</h1>;
 ```
 
+##
 ## Components
 - Accepts arbitrary inputs (called props)
 - Returns React elements
@@ -53,6 +55,7 @@ class Welcome extends React.Component {
 - Usually declared in the component constructor
 - State changes uses setState() method
 
+##
 ## Lifecycles
 - Components go through series of lifecycle
     - Mounting
