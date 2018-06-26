@@ -15,6 +15,9 @@
 - By default, React DOM escapes any values embedded in JSX before rendering them
 - Everything is converted to a string before being rendered. This helps prevent XSS (cross-site-scripting) attacks
 
+### 5. Compatibility
+- Has native libraries for IOS and Android.
+
 ## Element
 - Smallest building blocks of React apps.
 - Immutable objects, cheap to create
@@ -47,5 +50,40 @@ class Welcome extends React.Component {
 
 ### State
 - Local, private and mutable variables which are fully controlled by the component.
+- Usually declared in the component constructor
+- State changes uses setState() method
 
 ## Lifecycles
+- Components go through series of lifecycle
+    - Mounting
+    - Updating
+    - Unmounting
+![](http://projects.wojtekmaj.pl/react-lifecycle-methods-diagram/ogimage.201804100050.png)
+
+### Mounting
+- When an instance of a component is being created and inserted into the DOM
+- Will call the following methods in the order:
+```Java
+constructor()
+static getDerivedStateFromProps()
+render()
+componentDidMount()
+```
+
+### Updating
+- An update can be caused by changes to props or state.
+- Will call the following methods in the order:
+```Java
+static getDerivedStateFromProps()
+shouldComponentUpdate()
+render()
+getSnapshotBeforeUpdate()
+componentDidUpdate()
+```
+
+### Unmounting
+- When a component is being removed from the DOM
+- Will call the following methods in the order:
+```Java
+componentWillUnmount()
+```
