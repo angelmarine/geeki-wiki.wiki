@@ -1,6 +1,6 @@
-# Useful HTML elements
+## Useful HTML elements
 
-## 1. h1-h6
+### 1. h1-h6
 ```HTML
 <!--text heading on a webpage-->
 
@@ -9,7 +9,7 @@
 
 ```
 
-## 2. p
+### 2. p
 ```HTML
 <!--non-heading text-->
 
@@ -17,7 +17,7 @@
 
 ```
 
-## 3. a (anchor)
+### 3. a (anchor)
 ```HTML
 <!--used to add hyperlinks-->
 
@@ -25,7 +25,7 @@
 
 ```
 
-## 4. img
+### 4. img
 ```HTML
 <!--used to add image to webpage, self-closing-->
 
@@ -33,7 +33,7 @@
 
 ```
 
-## 5. video
+### 5. video
 ```HTML
 <!--used to add videos to webpage-->
 
@@ -43,7 +43,7 @@
 
 ```
 
-## 6. ul (unordered list)
+### 6. ul (unordered list)
 ```HTML
 <!--used to create lists, requires <li> elements-->
 
@@ -55,7 +55,7 @@
 
 ```
 
-## 7. div
+### 7. div
 ```HTML
 <!--used to organize HTML elements into different groups, can give class attributes-->
 
