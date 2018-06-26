@@ -3,7 +3,7 @@
 2. Using <scripts> tag + 'onclick' property in HTML
 3. Using <scripts> tag + using 'document.querySelector(selector)' in Javascript
 
-## Using inline Javascript in HTML
+### 1. Using inline Javascript in HTML
 
 ```HTML
 <head>
@@ -16,7 +16,7 @@
 ```
 
 
-## Using \<scripts\> tag + 'onclick' property in HTML
+### 2.Using \<scripts\> tag + 'onclick' property in HTML
 - Use 'onclick' property in HTML element to call Javascript function
 
 ```HTML
@@ -41,7 +41,7 @@ const buttonClick = () => {
 ```
 
 
-## Using \<scripts\> tag + using 'document.querySelector(selector)' in Javascript
+### 3. Using \<scripts\> tag + using 'document.querySelector(selector)' in Javascript
 - Use document.querySelector to select element in HTML
 - Define 'element.onclick' function in Javascript
 
