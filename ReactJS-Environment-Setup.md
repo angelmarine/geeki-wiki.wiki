@@ -1,9 +1,9 @@
-# 1. Install NPM and NodeJS
+## 1. Install NPM and NodeJS
 ```Javascript
 npm init     //initiate npm and make package.json file
 ```
 
-# 2. Install React and React-Dom
+## 2. Install React and React-Dom
 
 ```Javascript
 npm install --save react
@@ -13,7 +13,7 @@ npm install --save react
 npm install --save react-dom
 ```
 
-# 3. Install Babel and Plugins
+## 3. Install Babel and Plugins
 ```Javascript
 // install babel
 npm install -g babel // Babel
@@ -26,19 +26,19 @@ npm install --save babel-preset-react // need to install this preset in order to
 npm install --save babel-preset-es201x // need to install this preset in order to use 'es201x' in the '.bablerc' configuration file.
 ```
 
-# 4. Install Webpack
+## 4. Install Webpack
 ```Javascript
 npm install webpack --save
 npm install webpack-cli --save
 ```
 
-# 5. Create folders/files
+## 5. Create folders/files
 - **index.html**: main HTML page
 - **app.js**: entry point
 - **webpack.config.js**: for webpack configuration
 - **.babelrc**: for babel configuration
 
-# 6. Set compiler, server and loader in webpack.config.js
+## 6. Set compiler, server and loader in webpack.config.js
 - set entry point
 - set output path
 - set server config
@@ -76,7 +76,7 @@ module.exports = {
 };
 ```
 
-# 7. Set package.json
+## 7. Set package.json
 
 ```Javascript
 "scripts": {
