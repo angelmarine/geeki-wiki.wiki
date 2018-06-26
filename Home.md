@@ -8,4 +8,5 @@ So far, I have notes on
 3. React
 4. Babel
 5. Python
+6. Javascript
 
