@@ -1,4 +1,4 @@
-# Three approaches
+# Approaches
 1. Using inline Javascript in HTML
 2. Using <scripts> tag + 'onclick' property in HTML
 3. Using <scripts> tag + using 'document.querySelector(selector)' in Javascript
