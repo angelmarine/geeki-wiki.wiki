@@ -73,4 +73,4 @@ module.exports = {
 
 ### References
 - Building: [Link 1](https://blog.andrewray.me/webpack-when-to-use-and-why/)
-- Deloying: [Link 1](https://css-tricks.com/deployment/) [Link 2](https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/Publishing_your_website)
+- Deploying: [Link 1](https://css-tricks.com/deployment/) [Link 2](https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/Publishing_your_website)
